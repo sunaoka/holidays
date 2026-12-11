@@ -204,6 +204,13 @@ return array (
      'timezone_type' => 3,
      'timezone' => 'UTC',
   )),
+  '2027-02-08' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Day off for Second Day of Chinese New Year',
+     'date' => '2027-02-08 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
   '2027-03-10' => 
   \Sunaoka\Holidays\Holiday::__set_state(array(
      'name' => 'Hari Raya Puasa (tentative)',

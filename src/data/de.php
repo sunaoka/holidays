@@ -1,153 +1,6 @@
 <?php
 
 return array (
-  '2025-01-01' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Neujahrstag',
-     'date' => '2025-01-01 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-01-06' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Heilige Drei Könige (regionaler Feiertag)',
-     'date' => '2025-01-06 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-03-08' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Internationaler Frauentag (regionaler Feiertag)',
-     'date' => '2025-03-08 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-04-18' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Karfreitag',
-     'date' => '2025-04-18 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-04-20' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Ostern (regionaler Feiertag)',
-     'date' => '2025-04-20 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-04-21' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Ostermontag',
-     'date' => '2025-04-21 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-05-01' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Tag der Arbeit',
-     'date' => '2025-05-01 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-05-29' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Christi Himmelfahrt',
-     'date' => '2025-05-29 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-06-08' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Pfingsten (regionaler Feiertag)',
-     'date' => '2025-06-08 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-06-09' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Pfingstmontag',
-     'date' => '2025-06-09 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-06-19' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Fronleichnam (regionaler Feiertag)',
-     'date' => '2025-06-19 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-08-15' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Mariä Himmelfahrt (regionaler Feiertag)',
-     'date' => '2025-08-15 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-09-20' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Weltkindertag (Thüringen)',
-     'date' => '2025-09-20 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-10-03' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Tag der Deutschen Einheit',
-     'date' => '2025-10-03 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-10-31' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Reformationstag (regionaler Feiertag)',
-     'date' => '2025-10-31 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-11-01' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Allerheiligen (regionaler Feiertag)',
-     'date' => '2025-11-01 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-11-19' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Buß- und Bettag (Sachsen)',
-     'date' => '2025-11-19 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-12-24' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Heiligabend (halber Tag)',
-     'date' => '2025-12-24 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-12-25' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Erster Weihnachtstag',
-     'date' => '2025-12-25 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-12-26' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Zweiter Weihnachtstag',
-     'date' => '2025-12-26 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-12-31' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Silvester (halber Tag)',
-     'date' => '2025-12-31 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
   '2026-01-01' => 
   \Sunaoka\Holidays\Holiday::__set_state(array(
      'name' => 'Neujahrstag',
@@ -432,6 +285,153 @@ return array (
   \Sunaoka\Holidays\Holiday::__set_state(array(
      'name' => 'Zweiter Weihnachtstag',
      'date' => '2027-12-26 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2027-12-31' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Silvester (halber Tag)',
+     'date' => '2027-12-31 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-01-01' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Neujahrstag',
+     'date' => '2028-01-01 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-01-06' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Heilige Drei Könige (regionaler Feiertag)',
+     'date' => '2028-01-06 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-03-08' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Internationaler Frauentag (regionaler Feiertag)',
+     'date' => '2028-03-08 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-04-14' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Karfreitag',
+     'date' => '2028-04-14 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-04-16' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Ostern (regionaler Feiertag)',
+     'date' => '2028-04-16 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-04-17' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Ostermontag',
+     'date' => '2028-04-17 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-05-01' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Tag der Arbeit',
+     'date' => '2028-05-01 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-05-25' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Christi Himmelfahrt',
+     'date' => '2028-05-25 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-06-04' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Pfingsten (regionaler Feiertag)',
+     'date' => '2028-06-04 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-06-05' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Pfingstmontag',
+     'date' => '2028-06-05 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-06-15' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Fronleichnam (regionaler Feiertag)',
+     'date' => '2028-06-15 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-08-15' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Mariä Himmelfahrt (regionaler Feiertag)',
+     'date' => '2028-08-15 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-09-20' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Weltkindertag (Thüringen)',
+     'date' => '2028-09-20 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-10-03' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Tag der Deutschen Einheit',
+     'date' => '2028-10-03 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-10-31' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Reformationstag (regionaler Feiertag)',
+     'date' => '2028-10-31 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-11-01' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Allerheiligen (regionaler Feiertag)',
+     'date' => '2028-11-01 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-11-22' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Buß- und Bettag (Sachsen)',
+     'date' => '2028-11-22 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-12-24' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Heiligabend (halber Tag)',
+     'date' => '2028-12-24 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-12-25' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Erster Weihnachtstag',
+     'date' => '2028-12-25 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-12-26' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Zweiter Weihnachtstag',
+     'date' => '2028-12-26 00:00:00.000000',
      'timezone_type' => 3,
      'timezone' => 'UTC',
   )),

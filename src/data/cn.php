@@ -1,216 +1,6 @@
 <?php
 
 return array (
-  '2025-01-01' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '元旦',
-     'date' => '2025-01-01 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-01-28' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '除夕',
-     'date' => '2025-01-28 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-01-29' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '春节',
-     'date' => '2025-01-29 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-01-30' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '黄金周',
-     'date' => '2025-01-30 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-01-31' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '黄金周',
-     'date' => '2025-01-31 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-02-01' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '黄金周',
-     'date' => '2025-02-01 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-02-02' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '黄金周',
-     'date' => '2025-02-02 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-02-03' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '黄金周',
-     'date' => '2025-02-03 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-02-04' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '黄金周',
-     'date' => '2025-02-04 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-03-08' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '国际妇女节 （半天）',
-     'date' => '2025-03-08 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-04-04' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '清明节',
-     'date' => '2025-04-04 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-04-05' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '清明节',
-     'date' => '2025-04-05 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-04-06' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '清明节',
-     'date' => '2025-04-06 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-05-01' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '五一劳动节',
-     'date' => '2025-05-01 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-05-02' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '五一劳动节',
-     'date' => '2025-05-02 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-05-03' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '五一劳动节',
-     'date' => '2025-05-03 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-05-04' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '五一劳动节',
-     'date' => '2025-05-04 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-05-05' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '五一劳动节',
-     'date' => '2025-05-05 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-05-31' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '端午节',
-     'date' => '2025-05-31 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-06-01' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '端午节',
-     'date' => '2025-06-01 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-06-02' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '端午节',
-     'date' => '2025-06-02 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-08-01' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '建军节 （半天）',
-     'date' => '2025-08-01 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-10-01' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '国庆节',
-     'date' => '2025-10-01 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-10-02' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '黄金周 (国庆节)',
-     'date' => '2025-10-02 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-10-03' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '黄金周 (国庆节)',
-     'date' => '2025-10-03 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-10-04' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '黄金周 (国庆节)',
-     'date' => '2025-10-04 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-10-05' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '黄金周 (国庆节)',
-     'date' => '2025-10-05 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-10-06' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '黄金周 (国庆节)',
-     'date' => '2025-10-06 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-10-07' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '黄金周 (国庆节)',
-     'date' => '2025-10-07 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-10-08' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => '黄金周 (国庆节)',
-     'date' => '2025-10-08 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
   '2026-01-01' => 
   \Sunaoka\Holidays\Holiday::__set_state(array(
      'name' => '元旦',
@@ -642,6 +432,146 @@ return array (
   \Sunaoka\Holidays\Holiday::__set_state(array(
      'name' => '黄金周 (国庆节)',
      'date' => '2027-10-07 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-01-01' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => '元旦',
+     'date' => '2028-01-01 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-01-25' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => '除夕',
+     'date' => '2028-01-25 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-01-26' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => '春节',
+     'date' => '2028-01-26 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-01-27' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => '黄金周',
+     'date' => '2028-01-27 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-01-28' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => '黄金周',
+     'date' => '2028-01-28 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-01-29' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => '黄金周',
+     'date' => '2028-01-29 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-01-30' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => '黄金周',
+     'date' => '2028-01-30 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-01-31' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => '黄金周',
+     'date' => '2028-01-31 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-03-08' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => '国际妇女节 （半天）',
+     'date' => '2028-03-08 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-04-04' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => '清明节',
+     'date' => '2028-04-04 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-05-01' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => '五一劳动节',
+     'date' => '2028-05-01 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-05-04' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => '青年节 （半天）',
+     'date' => '2028-05-04 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-05-28' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => '端午节',
+     'date' => '2028-05-28 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-08-01' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => '建军节 （半天）',
+     'date' => '2028-08-01 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-10-01' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => '国庆节',
+     'date' => '2028-10-01 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-10-02' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => '黄金周 (国庆节)',
+     'date' => '2028-10-02 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-10-03' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => '中秋节',
+     'date' => '2028-10-03 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-10-04' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => '黄金周 (国庆节)',
+     'date' => '2028-10-04 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-10-05' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => '黄金周 (国庆节)',
+     'date' => '2028-10-05 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-10-06' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => '黄金周 (国庆节)',
+     'date' => '2028-10-06 00:00:00.000000',
      'timezone_type' => 3,
      'timezone' => 'UTC',
   )),

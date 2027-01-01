@@ -1,62 +1,6 @@
 <?php
 
 return array (
-  '2025-01-01' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'New Year\'s Day',
-     'date' => '2025-01-01 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-04-18' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Good Friday',
-     'date' => '2025-04-18 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-04-21' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Easter Monday (regional holiday)',
-     'date' => '2025-04-21 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-05-05' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Early May Bank Holiday',
-     'date' => '2025-05-05 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-05-26' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Spring Bank Holiday',
-     'date' => '2025-05-26 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-08-25' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Summer Bank Holiday (regional holiday)',
-     'date' => '2025-08-25 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-12-25' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Christmas Day',
-     'date' => '2025-12-25 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-12-26' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Boxing Day',
-     'date' => '2025-12-26 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
   '2026-01-01' => 
   \Sunaoka\Holidays\Holiday::__set_state(array(
      'name' => 'New Year\'s Day',
@@ -187,6 +131,69 @@ return array (
   \Sunaoka\Holidays\Holiday::__set_state(array(
      'name' => 'Substitute Bank Holiday for Boxing Day',
      'date' => '2027-12-28 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-01-01' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'New Year\'s Day',
+     'date' => '2028-01-01 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-01-03' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'New Year\'s Day observed',
+     'date' => '2028-01-03 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-04-14' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Good Friday',
+     'date' => '2028-04-14 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-04-17' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Easter Monday (regional holiday)',
+     'date' => '2028-04-17 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-05-01' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Early May Bank Holiday',
+     'date' => '2028-05-01 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-05-29' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Spring Bank Holiday',
+     'date' => '2028-05-29 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-08-28' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Summer Bank Holiday (regional holiday)',
+     'date' => '2028-08-28 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-12-25' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Christmas Day',
+     'date' => '2028-12-25 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-12-26' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Boxing Day',
+     'date' => '2028-12-26 00:00:00.000000',
      'timezone_type' => 3,
      'timezone' => 'UTC',
   )),

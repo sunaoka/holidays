@@ -1,104 +1,6 @@
 <?php
 
 return array (
-  '2025-01-01' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'New Year\'s Day',
-     'date' => '2025-01-01 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-01-09' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'National Day of Mourning for Jimmy Carter',
-     'date' => '2025-01-09 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-01-20' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Martin Luther King Jr. Day',
-     'date' => '2025-01-20 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-02-17' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Presidents’ Day',
-     'date' => '2025-02-17 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-05-26' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Memorial Day',
-     'date' => '2025-05-26 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-06-19' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Juneteenth',
-     'date' => '2025-06-19 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-07-04' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Independence Day',
-     'date' => '2025-07-04 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-09-01' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Labor Day',
-     'date' => '2025-09-01 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-10-13' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Columbus Day',
-     'date' => '2025-10-13 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-11-11' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Veterans Day',
-     'date' => '2025-11-11 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-11-27' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Thanksgiving Day',
-     'date' => '2025-11-27 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-12-24' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Christmas Eve',
-     'date' => '2025-12-24 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-12-25' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Christmas Day',
-     'date' => '2025-12-25 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
-  '2025-12-26' => 
-  \Sunaoka\Holidays\Holiday::__set_state(array(
-     'name' => 'Day After Christmas Day',
-     'date' => '2025-12-26 00:00:00.000000',
-     'timezone_type' => 3,
-     'timezone' => 'UTC',
-  )),
   '2026-01-01' => 
   \Sunaoka\Holidays\Holiday::__set_state(array(
      'name' => 'New Year\'s Day',
@@ -278,6 +180,97 @@ return array (
   \Sunaoka\Holidays\Holiday::__set_state(array(
      'name' => 'Christmas Day',
      'date' => '2027-12-25 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2027-12-31' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'New Year\'s Day (substitute)',
+     'date' => '2027-12-31 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-01-01' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'New Year\'s Day',
+     'date' => '2028-01-01 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-01-17' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Martin Luther King Jr. Day',
+     'date' => '2028-01-17 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-02-21' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Presidents’ Day',
+     'date' => '2028-02-21 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-05-29' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Memorial Day',
+     'date' => '2028-05-29 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-06-19' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Juneteenth',
+     'date' => '2028-06-19 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-07-04' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Independence Day',
+     'date' => '2028-07-04 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-09-04' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Labor Day',
+     'date' => '2028-09-04 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-10-09' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Columbus Day',
+     'date' => '2028-10-09 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-11-10' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Veterans Day (substitute)',
+     'date' => '2028-11-10 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-11-11' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Veterans Day',
+     'date' => '2028-11-11 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-11-23' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Thanksgiving Day',
+     'date' => '2028-11-23 00:00:00.000000',
+     'timezone_type' => 3,
+     'timezone' => 'UTC',
+  )),
+  '2028-12-25' => 
+  \Sunaoka\Holidays\Holiday::__set_state(array(
+     'name' => 'Christmas Day',
+     'date' => '2028-12-25 00:00:00.000000',
      'timezone_type' => 3,
      'timezone' => 'UTC',
   )),
